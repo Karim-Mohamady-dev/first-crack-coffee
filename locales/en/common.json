@@ -1,1 +1,262 @@
-{"app":{"demo":"Demo data — no real orders","name":"First Crack","tagline":"Small-batch coffee roastery"},"beans":{"addToCart":"Add to cart","added":"Added to cart","bean1":{"name":"Ethiopia Yirgacheffe","notes":"Jasmine, bergamot, apricot","origin":"Yirgacheffe, Ethiopia","roast":"Light"},"bean2":{"name":"Colombia Huila","notes":"Red apple, caramel, cocoa","origin":"Huila, Colombia","roast":"Medium"},"bean3":{"name":"Brazil Cerrado","notes":"Hazelnut, milk chocolate, orange","origin":"Cerrado, Brazil","roast":"Medium"},"bean4":{"name":"Kenya AA","notes":"Blackcurrant, grapefruit, brown sugar","origin":"Nyeri, Kenya","roast":"Light"},"bean5":{"name":"Sumatra Mandheling","notes":"Dark chocolate, cedar, spice","origin":"Gayo, Sumatra","roast":"Dark"},"bean6":{"name":"Guatemala Antigua","notes":"Toffee, cocoa nib, smoke","origin":"Antigua, Guatemala","roast":"Dark"},"noResults":"No beans match your search. Try another word.","perBag":"per 250 g bag","roastDark":"Dark","roastLight":"Light","roastMedium":"Medium","subtitle":"Six origins, roasted in 12 kg batches every Tuesday. All prices are demo prices.","title":"The beans"},"brew":{"grind":"Grind","method1":{"desc":"Bright, clean, and sweet — the best way to taste a single origin.","grind":"Medium-fine, like sand","name":"Pour Over","ratio":"1 : 16","step1":"Rinse the paper filter with hot water and discard the rinse water.","step2":"Add 15 g of coffee and pour 50 g of water at 94°C to bloom for 45 seconds.","step3":"Pour slowly in circles up to 250 g, keeping the bed level.","step4":"Let it draw down fully — total time 2:30 to 3:00.","step5":"Swirl the server, pour, and enjoy while it is hot.","time":"2:30 – 3:00"},"method2":{"desc":"Full-bodied and forgiving — a rich cup with almost no gear.","grind":"Coarse, like sea salt","name":"French Press","ratio":"1 : 14","step1":"Warm the press with hot water, then empty it.","step2":"Add 30 g of coarse coffee and 420 g of water at 94°C.","step3":"Stir gently, place the lid on, and wait 4 minutes.","step4":"Press the plunger down slowly and steadily.","step5":"Pour everything out right away so it does not over-extract.","time":"4:00"},"method3":{"desc":"Short, intense, and syrupy — the base of every milk drink.","grind":"Fine, like table salt","name":"Espresso","ratio":"1 : 2","step1":"Dose 18 g of finely ground coffee into the portafilter.","step2":"Distribute and tamp level with firm, even pressure.","step3":"Lock in and start the shot immediately.","step4":"Aim for 36 g out in 25–30 seconds.","step5":"Stir the shot and drink it, or build your milk drink on top.","time":"0:25 – 0:30"},"ratio":"Ratio","steps":"Steps","subtitle":"Pick a method and follow the steps. Ratios are coffee to water by weight.","time":"Time","title":"Brew guide"},"cart":{"checkout":"Checkout (demo)","continueShopping":"Continue shopping","demoCheckoutNote":"Demo checkout — no payment is taken and no order is really placed.","empty":"Your cart is empty. Add a bag of beans to get started.","orderPlaced":"Demo order placed!","orderThanks":"Thanks — this was a demo, so no coffee is on its way. Your cart has been cleared.","remove":"Remove","subtotal":"Subtotal","title":"Your cart"},"dial":{"beanJar":"Bean jar","charge":"Charge","firstCrack":"FIRST CRACK","hint":"Drag the dial, click a segment, or use the arrows to change the roast.","levelDark":"Dark","levelLight":"Light","levelMedium":"Medium","subtitle":"Turn the dial and watch the roast develop — the curve, the beans, and the whole page warm up with it.","tempLabel":"Bean temperature","timeLabel":"Roast time","title":"The roast dial"},"footer":{"demoNote":"Demo site — all beans, prices, and stories are examples.","invalid":"Please enter a valid email address.","newsletter":"Roast notes, first","newsletterText":"One email a month: new origins, roast days, and brew tips. No spam.","placeholder":"you@example.com","rights":"First Crack Coffee Roastery. All rights reserved.","subscribe":"Subscribe","success":"You are on the list — welcome to the roast!"},"hero":{"badgeDark":"BOLD - SMOKY","badgeLight":"RAW - GRASSY","badgeMedium":"BALANCED - SWEET","brewCta":"Brew guide","note":"Roasted in small batches · Shipped within 48 hours","shopCta":"Shop beans","sub":"We roast twelve kilos at a time, listen for the first crack, and stop the roast exactly when the bean tastes like itself — never a minute later.","title1":"TURN THE","title2":"DIAL."},"nav":{"beans":"Beans","brew":"Brew Guide","cart":"Cart","menu":"Menu","roasts":"Roasts","searchPlaceholder":"Search beans…","story":"Story"},"story":{"stat1":{"label":"Origins roasted","value":"6"},"stat2":{"label":"Kilos per batch","value":"12"},"stat3":{"label":"Roast days a week","value":"2"},"text1":"First Crack started in a garage with a second-hand drum roaster and a notebook full of roast curves. Every batch was tasted, logged, and roasted again a little better.","text2":"Today the roaster is bigger, but the rule is the same: small batches, honest origins, and a roast that stops at the first crack — when the bean opens up and the sweetness comes out.","title":"Our story"}}
+{
+  "nav": {
+    "product": "The beans",
+    "features": "Roast dates",
+    "how": "Subscription",
+    "pricing": "Prices",
+    "faq": "FAQ",
+    "cta": "Order beans",
+    "menu": "Menu",
+    "close": "Close",
+    "skip": "Skip to content",
+    "lang": "العربية"
+  },
+  "hero": {
+    "eyebrow": "Roasted Tuesday · shipped Wednesday",
+    "title": "Coffee roasted the day it ships",
+    "subtitle": "Three beans on the shelf, no more. We roast on Tuesday, rest the bags overnight, and post them on Wednesday with the roast date printed on the front. If it arrives more than ten days old, the next bag is on us.",
+    "proof": "3 beans · roasted Tuesdays · shipped in 24 hours",
+    "trust": "1,600 bags a month out of a two-kilo roaster",
+    "photoAlt": "Coffee beans in a roaster drum",
+    "caption": "Roast log, batch 214"
+  },
+  "panel": {
+    "label": "On the shelf",
+    "note": "Each bag carries the roast date, the farm and the process, not a vague strength number.",
+    "items": [
+      {
+        "name": "Guji, Ethiopia",
+        "meta": "Washed · peach, jasmine, black tea",
+        "value": "€14"
+      },
+      {
+        "name": "Huila, Colombia",
+        "meta": "Washed · red apple, caramel, cocoa",
+        "value": "€13"
+      },
+      {
+        "name": "Kirinyaga, Kenya",
+        "meta": "Washed · blackcurrant, tomato, cane",
+        "value": "€16"
+      },
+      {
+        "name": "Decaf, Brazil",
+        "meta": "Sugarcane process · hazelnut, plum",
+        "value": "€13"
+      }
+    ]
+  },
+  "stats": {
+    "items": [
+      {
+        "value": "24h",
+        "label": "from roast to the post office"
+      },
+      {
+        "value": "3",
+        "label": "beans on the shelf at any time"
+      },
+      {
+        "value": "2kg",
+        "label": "roaster, so batches stay small"
+      },
+      {
+        "value": "10",
+        "label": "days, or the next bag is on us"
+      }
+    ],
+    "note": "We roast to the week's orders, so nothing sits in a warehouse."
+  },
+  "problem": {
+    "eyebrow": "Why First Crack",
+    "title": "Supermarket coffee is months old",
+    "text": "A bag with a best-before date a year out was roasted long before you met it. Coffee is at its best between five and twenty days, and that is the whole argument.",
+    "items": [
+      {
+        "title": "The roast date, printed",
+        "text": "Not a best-before, a roast date, on the front of the bag, in the same place every week."
+      },
+      {
+        "title": "Small batches",
+        "text": "A two-kilo roaster means every batch is tasted before it goes in a bag, and a bad batch never ships."
+      },
+      {
+        "title": "Plain tasting notes",
+        "text": "Peach and jasmine, not a score out of a hundred. If you do not taste peach, tell us and we will change the note."
+      }
+    ]
+  },
+  "features": {
+    "eyebrow": "Roast dates",
+    "title": "How the week runs",
+    "items": [
+      {
+        "title": "Green on Monday",
+        "text": "The week's green coffee is weighed and the roast plan is set by how much was ordered."
+      },
+      {
+        "title": "Roast on Tuesday",
+        "text": "Three batches, each logged with the curve and the first crack time, tasted the same afternoon."
+      },
+      {
+        "title": "Rest overnight",
+        "text": "Bags are left open overnight so the coffee degasses, then sealed on Wednesday morning."
+      },
+      {
+        "title": "Post on Wednesday",
+        "text": "Everything ordered before Monday midnight leaves Wednesday, with the roast date on the label."
+      },
+      {
+        "title": "Grind to order",
+        "text": "Whole bean by default. If you want it ground, tell us the brewer and we set the grind."
+      },
+      {
+        "title": "Brew card",
+        "text": "Every bag comes with a recipe for filter and one for espresso, in grams and seconds."
+      }
+    ]
+  },
+  "steps": {
+    "eyebrow": "Subscription",
+    "title": "A bag every week or two",
+    "items": [
+      {
+        "title": "Pick a bean and a rhythm",
+        "text": "One bag every week, two weeks or month. Change the bean or skip any week from a link in the email."
+      },
+      {
+        "title": "It roasts and posts",
+        "text": "Your bag is roasted in the week it ships, never from a stock shelf."
+      },
+      {
+        "title": "Pause whenever",
+        "text": "Going away for three weeks? Skip three weeks with one click. No emails asking why."
+      }
+    ]
+  },
+  "social": {
+    "eyebrow": "Customers",
+    "title": "What customers say",
+    "items": [
+      {
+        "quote": "The Guji arrives on Thursday and by Saturday it is the best cup of the week. The roast date on the front is the reason I stopped buying from the supermarket.",
+        "name": "Salma Hegazy",
+        "role": "Subscriber, 14 months",
+        "avatar": "avatar-1.jpg"
+      },
+      {
+        "quote": "I emailed to say I could not taste the tomato note and they changed the note on the bag instead of arguing. That is why I stayed.",
+        "name": "Youssef Kamal",
+        "role": "Buys the Kenya every month",
+        "avatar": "avatar-2.jpg"
+      }
+    ]
+  },
+  "pricing": {
+    "eyebrow": "Prices",
+    "title": "Per bag, no subscription trap",
+    "subtitle": "250g bags. Subscribers pay less and can skip any week.",
+    "monthly": "One-off",
+    "yearly": "Subscriber",
+    "yearlyNote": "Save 15%",
+    "note": "Prices in EUR per 250g bag.",
+    "popular": "What most people order",
+    "tiers": [
+      {
+        "name": "Huila, Colombia",
+        "desc": "Red apple, caramel, cocoa",
+        "priceMonthly": "€13",
+        "priceYearly": "€11",
+        "period": "250g",
+        "features": [
+          "Washed",
+          "Roasted Tuesdays",
+          "Whole bean or ground",
+          "Brew card"
+        ],
+        "cta": "Order beans"
+      },
+      {
+        "name": "Guji, Ethiopia",
+        "desc": "Peach, jasmine, black tea",
+        "priceMonthly": "€14",
+        "priceYearly": "€12",
+        "period": "250g",
+        "features": [
+          "Washed",
+          "Roasted Tuesdays",
+          "Whole bean or ground",
+          "Brew card"
+        ],
+        "cta": "Order beans"
+      },
+      {
+        "name": "Kirinyaga, Kenya",
+        "desc": "Blackcurrant, tomato, cane",
+        "priceMonthly": "€16",
+        "priceYearly": "€13.60",
+        "period": "250g",
+        "features": [
+          "Washed",
+          "Small lot",
+          "Whole bean or ground",
+          "Brew card"
+        ],
+        "cta": "Order beans"
+      }
+    ]
+  },
+  "faq": {
+    "eyebrow": "FAQ",
+    "title": "Before you order",
+    "items": [
+      {
+        "q": "When will my bag be roasted?",
+        "a": "In the week it ships. Order before Monday midnight and it is roasted Tuesday, posted Wednesday."
+      },
+      {
+        "q": "Whole bean or ground?",
+        "a": "Whole bean by default. If you order ground, tell us the brewer and we set it: filter, espresso, moka or French press."
+      },
+      {
+        "q": "Can I pause a subscription?",
+        "a": "Any week, with one click in the email. Skip one, skip five, or change the bean."
+      }
+    ]
+  },
+  "final": {
+    "title": "Order beans",
+    "text": "Roasted Tuesday, posted Wednesday, with the date on the front of the bag.",
+    "cta": "Order beans",
+    "note": "Free delivery over €30 · Skip any week · 10-day freshness promise",
+    "photoAlt": "A bag of coffee beans on a counter"
+  },
+  "form": {
+    "label": "Email",
+    "placeholder": "you@example.com",
+    "button": "Order beans",
+    "errorRequired": "Enter your email to order beans.",
+    "errorEmail": "That address does not look right. Check it and try again.",
+    "success": "Thanks. Your order link is on its way.",
+    "privacyNote": "We use your email only for the order and the roast note."
+  },
+  "footer": {
+    "tagline": "A two-kilo roastery: three beans, roasted on Tuesday, posted on Wednesday.",
+    "product": "Product",
+    "company": "Company",
+    "privacy": "Privacy policy",
+    "terms": "Terms of service",
+    "rights": "All rights reserved.",
+    "privacyText": "This is a demo privacy notice. First Crack keeps your order and subscription details only.",
+    "termsText": "This is a demo terms notice. Subscriptions can be skipped or cancelled at any time, and bags over ten days old are replaced."
+  },
+  "cookie": {
+    "text": "We use cookies to remember your grind and your language.",
+    "accept": "Accept",
+    "decline": "Decline"
+  },
+  "misc": {
+    "demo": "Batch 214",
+    "backTop": "Back to top"
+  }
+}
